@@ -1,24 +1,9 @@
-import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function AiPowered() {
-  const aiImage = PlaceHolderImages.find((p) => p.id === 'ai-feature-image');
   return (
     <section className="py-16 md:py-24">
-      <div className="container grid lg:grid-cols-2 gap-12 md:gap-16 items-center">
-        <div className="relative h-80 lg:h-[450px] w-full rounded-2xl overflow-hidden shadow-2xl group">
-          {aiImage && (
-            <Image
-              src={aiImage.imageUrl}
-              alt={aiImage.description}
-              fill
-              className="object-cover group-hover:scale-105 transition-transform duration-500 ease-in-out"
-              data-ai-hint={aiImage.imageHint}
-            />
-          )}
-          <div className="absolute inset-0 bg-gradient-to-t from-background/20 to-transparent" />
-        </div>
-        <div className="flex flex-col gap-6">
+      <div className="container">
+        <div className="flex flex-col gap-6 items-center text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-headline font-bold">
             Your Personal AI Tutor, Available 24/7
           </h2>
