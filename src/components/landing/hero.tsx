@@ -1,4 +1,3 @@
-
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { ArrowRight } from 'lucide-react';
@@ -6,7 +5,7 @@ import { ArrowRight } from 'lucide-react';
 export function Hero() {
   return (
     <section className="container py-12 md:py-24 text-center">
-      <div className="flex flex-col gap-6 items-center">
+      <div className="mx-auto flex flex-col items-center gap-6">
         <Badge
           variant="outline"
           className="text-sm py-1 px-3 border-primary/50 text-primary"
