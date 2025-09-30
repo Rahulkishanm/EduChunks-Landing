@@ -29,8 +29,8 @@ const features = [
 
 export function Features() {
   return (
-    <section className="w-full py-16 md:py-24 bg-muted/50">
-      <div className="container px-4 md:px-6">
+    <section className="w-full">
+      <div className="container">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-headline font-bold">
             Why EduChunks?
