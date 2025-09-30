@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react';
 export function Hero() {
   return (
     <section className="container py-12 md:py-24 text-center">
-      <div className="mx-auto flex flex-col gap-6 max-w-3xl">
+      <div className="mx-auto flex flex-col items-center gap-6 max-w-3xl">
         <Badge
           variant="outline"
           className="text-sm py-1 px-3 border-primary/50 text-primary mx-auto"
