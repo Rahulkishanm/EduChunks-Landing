@@ -7,7 +7,7 @@ import { Footer } from '@/components/landing/footer';
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col bg-background">
+    <div className="flex min-h-screen flex-col items-center bg-background">
       <Header />
       <main>
         <Hero />
