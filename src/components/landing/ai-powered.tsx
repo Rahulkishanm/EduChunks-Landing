@@ -4,9 +4,9 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 export function AiPowered() {
   const aiImage = PlaceHolderImages.find((p) => p.id === 'ai-feature-image');
   return (
-    <section className="py-20 md:py-32">
-      <div className="container grid lg:grid-cols-2 gap-16 items-center">
-        <div className="relative h-80 lg:h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl group">
+    <section className="py-16 md:py-24">
+      <div className="container grid lg:grid-cols-2 gap-12 md:gap-16 items-center">
+        <div className="relative h-80 lg:h-[450px] w-full rounded-2xl overflow-hidden shadow-2xl group">
           {aiImage && (
             <Image
               src={aiImage.imageUrl}

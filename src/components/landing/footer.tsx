@@ -5,9 +5,9 @@ import { EmailForm } from '@/components/landing/email-form';
 
 export function Footer() {
   return (
-    <footer className="py-12 md:py-16 bg-background border-t">
+    <footer className="py-12 bg-background border-t">
       <div className="container">
-        <div className="grid md:grid-cols-3 gap-12">
+        <div className="grid md:grid-cols-3 gap-8 md:gap-12">
           <div className="flex flex-col gap-4 items-start">
             <Link
               href="/"

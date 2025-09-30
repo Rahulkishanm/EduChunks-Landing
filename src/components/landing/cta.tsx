@@ -3,8 +3,8 @@ import { EmailForm } from '@/components/landing/email-form';
 
 export function Cta() {
   return (
-    <section id="demo" className="py-20 md:py-28 bg-muted/50">
-      <div className="container flex flex-col items-center text-center gap-6">
+    <section id="demo" className="py-16 md:py-24 bg-muted/50">
+      <div className="container flex flex-col items-center text-center gap-6 px-4 md:px-6">
         <h2 className="text-3xl md:text-4xl font-headline font-bold">
           Ready to See the Future of Learning?
         </h2>

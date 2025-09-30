@@ -2,15 +2,15 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "A person focused on reading a book in a modern, well-lit environment.",
-      "imageUrl": "https://images.unsplash.com/photo-1525451350286-a21d5aef139c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjByZWFkaW5nfGVufDB8fHx8MTc1OTI0NTQ5MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person reading"
+      "description": "A cartoon brain lifting weights, symbolizing the strengthening of knowledge through learning.",
+      "imageUrl": "https://images.unsplash.com/photo-1644648479153-2a3dbee76212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXJ0b29uJTIwYnJhaW58ZW58MHx8fHwxNzU5MjQ1NjI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon brain"
     },
     {
       "id": "ai-feature-image",
-      "description": "An abstract visualization of an AI neural network or data processing.",
-      "imageUrl": "https://images.unsplash.com/photo-1579548122080-c35fd6820ecb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzU5MjA4MDcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract technology"
+      "description": "A friendly cartoon robot pointing at a chalkboard with formulas, representing an AI tutor.",
+      "imageUrl": "https://images.unsplash.com/photo-1732811798242-6d31a6164660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXJ0b29uJTIwcm9ib3R8ZW58MHx8fHwxNzU5MjQ1NjI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon robot"
     }
   ]
 }

@@ -29,7 +29,7 @@ const features = [
 
 export function Features() {
   return (
-    <section className="py-20 md:py-28 bg-muted/50">
+    <section className="py-16 md:py-24 bg-muted/50">
       <div className="container">
         <div className="max-w-2xl mx-auto text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-headline font-bold">
@@ -43,7 +43,7 @@ export function Features() {
           {features.map((feature, i) => (
             <Card
               key={i}
-              className="flex flex-col items-center text-center p-8 bg-card shadow-lg hover:shadow-primary/20 hover:-translate-y-2 transition-all duration-300"
+              className="flex flex-col items-center text-center p-6 md:p-8 bg-card shadow-lg hover:shadow-primary/20 hover:-translate-y-2 transition-all duration-300"
             >
               <div className="mb-4 bg-primary/10 p-4 rounded-full">
                 {feature.icon}

@@ -8,7 +8,7 @@ export function Hero() {
   const heroImage = PlaceHolderImages.find((p) => p.id === 'hero-image');
 
   return (
-    <section className="container grid lg:grid-cols-2 gap-12 items-center py-20 md:py-32">
+    <section className="container grid lg:grid-cols-2 gap-12 items-center py-12 md:py-24">
       <div className="flex flex-col gap-6 items-start">
         <Badge variant="outline" className="text-sm py-1 px-3 border-primary/50 text-primary">
           Launching Soon
@@ -27,7 +27,7 @@ export function Hero() {
           </Button>
         </a>
       </div>
-      <div className="relative h-80 lg:h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl group">
+      <div className="relative h-80 lg:h-[450px] w-full rounded-2xl overflow-hidden shadow-2xl group">
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
